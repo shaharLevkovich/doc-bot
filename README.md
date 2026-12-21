@@ -29,7 +29,7 @@ I first built retrieval with keyword matching (weighted by word rarity, IDF), th
 Requires Node.js 22 or newer and an Anthropic API key (console.anthropic.com).
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/shaharLevkovich/doc-bot
 cd doc-bot
 npm install
 export ANTHROPIC_API_KEY="your-key-here"
