@@ -19,5 +19,6 @@
   "homepage": "https://github.com/shaharLevkovich/doc-bot#readme",
   "dependencies": {
     "@anthropic-ai/sdk": "^1.23.0"
-  }
+  },
+  "type": "module"
 }
