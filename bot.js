@@ -1,5 +1,5 @@
 import Anthropic from "@anthropic-ai/sdk";
-import { retrieve } from "./retrieve.js";
+import { retrieve } from "./retrieve-embed.js";
 
 const client = new Anthropic();
 
@@ -10,7 +10,7 @@ Do not use outside knowledge and do not guess.
 Keep the answer short and clear.`;
 
 export async function ask(question) {
-  const chunks = retrieve(question);
+  const chunks = await retrieve(question);
 
   const context = chunks
     .map((c) => `[Section ${c.title}]\n${c.text}`)
