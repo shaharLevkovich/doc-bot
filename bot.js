@@ -29,7 +29,7 @@ export async function ask(question) {
   });
 
   return {
-    answer: response.content[0].text,
+    answer: response.content.find((block) => block.type === "text")?.text ?? "",
     sources: chunks.map((c) => c.title),
   };
 }
